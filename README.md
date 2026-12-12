@@ -1,5 +1,7 @@
 # Folder DJ Kit
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/caeled)
+
 A local-first DJ kit that grew out of a folder of music and one question:
 "how hard would a small web page be?"
 
